@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="icon" href="./Assets/favicon.png" type="image/x-icon">
+    <title>YouTube</title>
+</head>
+<body> 
+    <div class="navbar">
+        <div class="logo">
+            <i class="material-icons" id="menu">menu</i> 
+            <img  class="youtube-logo" src="./Assets/youtube-ar21.svg" alt="youtube logo">
+        </div>
+
+        <div class="searchbar">
+            <form class="search">
+                <input type="text" placeholder="search"/>
+                <button type="button"><img src="./Assets/search.svg" alt="search-button"> </button>
+            </form>
+
+            <button class="voice-search" alt="voice-search"><i class="material-icons">mic</i></button>
+        </div>
+
+        <div class="navigation">
+            <button type="button" class="create" alt="create-button"><i class="material-icons">add</i> Create</button>
+            <button type="button" class="notifications" alt="notifications-button"><i class="material-icons">notifications</i></button>
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                <i class="material-icons" id="theme-icon">dark_mode</i>
+            </button>
+            <button type="button" class="login-button" alt="login-button" onclick="window.location.href='login.html'">
+                <i class="material-icons">account_circle</i>
+                Sign in
+            </button>
+            <!-- add img below -->
+            <button class="profile" alt="profile-image">  </button>
+        </div>
+    </div>
+    <div class="mainbody">
+        <div class="categories">
+            <div class="category-section">
+                <span class="category">
+                    <i class="material-icons">home</i>
+                    Home
+                </span>
+
+                <span class="category">
+                    <i class="material-icons">smart_display</i>
+                    Shorts
+                </span>
+            </div>
+            <div class="category-section">
+                <span class="category">
+                    <h2>Subscriptions</h2><i class="material-icons">keyboard_arrow_right</i>
+                </span>
+                <span class="subscriptions">
+                    <img src="/Assets/MDM Sketch Comedy.jpg">
+                    MDM Sketch Comedy
+                </span>
+                <span class="subscriptions">
+                    <img src="./Assets/zaio.jpg">
+                    Zaio
+                </span>
+                <span class="subscriptions">
+                    <img src="./Assets/Man City.jpg">
+                    Man City
+                </span>
+                <span class="subscriptions">
+                    <img src="./Assets/carwow.jpg">
+                    carwow
+                </span>
+                <span class="subscriptions">
+                    <img src="./Assets/major league.jpg">
+                    Major League DJz
+                </span>
+                <span class="subscriptions">
+                    <img src="./Assets/Amulya's.jpg">
+                    Amulya's Academy
+                </span>
+                <span class="subscriptions">
+                    <img src="./Assets/william last.jpg">
+                    William Last KRM
+                </span>
+                <span class="category">
+                    <i class="material-icons">keyboard_arrow_down</i>
+                    Show more
+                </span>
+            </div>
+            <div class="category-section">
+                 <span class="category">
+                    <h2>You</h2><i class="material-icons">keyboard_arrow_right</i>
+                </span>
+                 <span class="category">
+                    <i class="material-icons">history</i>
+                    History
+                </span>
+                <span class="category">
+                    <i class="material-icons">playlist_play</i>
+                    Playlists
+                </span>
+                <span class="category">
+                    <i class="material-icons">schedule</i>
+                    Watch later
+                </span>
+                <span class="category">
+                    <i class="material-icons">thumb_up</i>
+                    Liked videos
+                </span>
+                <span class="category">
+                    <i class="material-icons">video_library</i>
+                    Your videos
+                </span>
+                <span class="category">
+                    <i class="material-icons">download</i>
+                    Downloads
+                </span>
+                <span class="category">
+                    <i class="material-icons">keyboard_arrow_down</i>
+                    See more
+                </span>
+            </div>
+            <div class="category-section">
+                <div class="category">
+                   <h2>Explore</h2>
+                </div>
+                <span class="category">
+                    <i class="material-icons">music_note</i>
+                    Music
+                </span>
+                <span class="category">
+                    <i class="material-icons">videogame_asset</i>
+                    Gaming
+                </span>
+                <span class="category">
+                    <i class="material-icons">newspaper</i>
+                    News
+                </span>
+                <span class="category">
+                    <i class="material-icons">keyboard_arrow_down</i>
+                    Show more
+                </span>
+            </div>
+            <div class="category-section">
+                <div class="category">
+                    <h2>More from youTube</h2>
+                </div>
+                <span class="category">
+                    <i class="material-icons " id="premium">play_circle_filled</i>
+                    YouTube Premium
+                </span>
+                <span class="category">
+                    <i class="material-icons " id="studio">hexagon</i>
+                    YouTube Studio
+                </span>
+                <span class="category">
+                    <i class="material-icons " id="music">play_circle_outline</i>
+                    YouTube Music
+                </span>
+                <span class="category">
+                    <i class="material-icons" id="kids" >play_circle_outline</i>
+                    YouTube Kids
+                </span>
+            </div>
+            <div class="category-section">
+                <span class="category">
+                    <i class="material-icons">settings</i>
+                    Settings
+                </span>
+                <span class="category">
+                    <i class="material-icons">flag</i>
+                    Report history
+                </span>
+                <span class="category">
+                    <i class="material-icons">help</i>
+                    Help
+                </span>
+                <span class="category">
+                    <i class="material-icons">feedback</i>
+                    Send feedback
+                </span>
+            </div>
+            <div class="categories-footer">
+                <div class="footer-section">
+                    <span>About</span>
+                    <span>Press</span>
+                    <span>Copyright</span>
+                    <span>Contact Us</span>
+                    <span>Create</span>
+                    <span>Advetise</span>
+                    <span>Developers</span>
+                </div>
+
+                <div class="footer-section">
+                    <span>Terms</span>
+                    <span>Privacy</span>
+                    <span>Policy & Safety</span>
+                    <span>How YouTube works</span>
+                    <span>Test new features</span>
+                </div>
+                <span class="copyright">&copy; 2026 zaio YouTube Clone</span>
+            </div>
+        </div>
+
+        <main>
+            <div class="filter-bar" role="tablist" aria-label="video-categories">
+
+                <button role="tab" aria-selected="false">All</button>
+                <button role="tab" aria-selected="false">Music</button>
+                <button role="tab" aria-selected="false">Manchester United F.C.</button>
+                <button role="tab" aria-selected="false">Premier League</button>
+                <button role="tab" aria-selected="false">UEFA Champions League</button>
+                <button role="tab" aria-selected="false">Mixes</button>
+                <button role="tab" aria-selected="false">Podcasts</button>
+                <button role="tab" aria-selected="false">Skills</button>
+                <button role="tab" aria-selected="false">Live</button>
+                <button role="next" aria-selected="false"><i class="material-icons">keyboard_arrow_right</i></button>
+                
+            </div>
+
+          <div class="videos">
+     <div class="video-grid">
+
+    
+    <div class="video">
+      <div class="thumbnail">
+        <img src="https://i.ytimg.com/vi/wHh23Ez4AwI/hq720.jpg" alt="first-video">
+      </div>
+      <div class="details">
+        <div class="profile">
+          <img src="./Assets/psg.jpg" alt="psg-icon">
+        </div>
+        <div class="video-details">
+          <p>Goals, goals, goals: PSG 5-2 Chelsea</p>
+          <div class="posted-by">
+            <span>PSG - Paris Saint-Germain</span>
+            <div class="view-date">
+              <span>636k views</span> • <span>4 days ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="video">
+      <div class="thumbnail">
+        <img src="https://i.ytimg.com/vi/iia2pMBFMuM/hqdefault.jpg" alt="second-video">
+      </div>
+      <div class="details">
+        <div class="profile">
+          <img src="./Assets/major league.jpg" alt="major-league-icon">
+        </div>
+        <div class="video-details">
+          <p>UNTITLED AUDIO MIX S2 / EP11 | Major League DJz B2B Masšh</p>
+          <div class="posted-by">
+            <span>Major League DJz and Masšh</span>
+            <div class="view-date">
+              <span>11k views</span> • <span>2 days ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="video">
+      <div class="thumbnail">
+        <img src="https://i.ytimg.com/vi/ZWCK1jDlH14/hqdefault.jpg" alt="third-video">
+      </div>
+      <div class="details">
+        <div class="profile">
+          <img src="./Assets/koko records.jpg" alt="koko-records-icon">
+        </div>
+        <div class="video-details">
+          <p>Ntokozo Mbambo - We Pray for More (Live)</p>
+          <div class="posted-by">
+            <span>Koko Records</span>
+            <div class="view-date">
+              <span>13m views</span> • <span>7 years ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="video">
+      <div class="thumbnail">
+        <img src="https://i.ytimg.com/an_webp/0oxAGgBY2Jg/mqdefault_6s.webp?du=3000&sqp=CNjm3s0G&rs=AOn4CLCjRpSlEj-VquFd8JZPhQgfRVleqA" alt="fourth-video">
+      </div>
+      <div class="details">
+        <div class="profile">
+          <img src="./Assets/lfc.jpg" alt="Liverpool-fc-icon">
+        </div>
+        <div class="video-details">
+          <p>Highlights: Liverpool 1-1 Spurs | Another Szoboszlai Free-Kick</p>
+          <div class="posted-by">
+            <span>Liverpool FC</span>
+            <div class="view-date">
+              <span>342k views</span> • <span>9 hours ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="video">
+      <div class="thumbnail">
+        <img src="https://i.ytimg.com/an_webp/4CH-LyK_5xg/mqdefault_6s.webp?du=3000&sqp=CMD43s0G&rs=AOn4CLDKv6jK07rSP6TfsBXkTfFEu2Jtlw" alt="fifth-video">
+      </div>
+      <div class="details">
+        <div class="profile">
+          <img src="./Assets/MDM Sketch Comedy.jpg" alt="MDM-Sketch-Comedy-icon">
+        </div>
+        <div class="video-details">
+          <p>uDlamini YiStar Part 5 Episode 15 Love Is Stupid</p>
+          <div class="posted-by">
+            <span>MDM Sketch Comedy</span>
+            <div class="view-date">
+              <span>656k views</span> • <span>10 days ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="video">
+      <div class="thumbnail">
+        <img src="https://i.ytimg.com/an_webp/FE1vSjikzEQ/mqdefault_6s.webp?du=3000&sqp=CLTF3s0G&rs=AOn4CLB-0EvCBShINijq30gA5Bqc0CI7RQ" alt="sixth-video">
+      </div>
+      <div class="details">
+        <div class="profile">
+          <img src="./Assets/l-z.jpg" alt="Langa-Zono-icon">
+        </div>
+        <div class="video-details">
+          <p>Hugh Masekela The Late [Living] Jazz Legend Performs Stimela</p>
+          <div class="posted-by">
+            <span>Langa Zono</span>
+            <div class="view-date">
+              <span>3m views</span> • <span>10 years ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="video">
+      <div class="thumbnail">
+        <img src="https://i.ytimg.com/an_webp/1JhA6-DN78I/mqdefault_6s.webp?du=3000&sqp=CMyE380G&rs=AOn4CLBLocJ8kSMd8FWKn_lf2abdoxBzSA" alt="seventh-video">
+      </div>
+      <div class="details">
+        <div class="profile">
+          <img src="./Assets/man-united.jpg" alt="Man-Utd-icon">
+        </div>
+        <div class="video-details">
+          <p>Frustrating Night At Old Trafford | Man Utd v Wolves | Highlights</p>
+          <div class="posted-by">
+            <span>Manchester United F.C.</span>
+            <div class="view-date">
+              <span>904k views</span> • <span>2 month ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="video">
+      <div class="thumbnail">
+        <img src="https://i.ytimg.com/vi/Ke90Tje7VS0/hqdefault.jpg" alt="eighth-video">
+      </div>
+      <div class="details">
+        <div class="profile">
+          <img src="./Assets/code academy.jpg" alt="coding-icon">
+        </div>
+        <div class="video-details">
+          <p>React JS Full Tutorial for Beginners</p>
+          <div class="posted-by">
+            <span>Code Academy</span>
+            <div class="view-date">
+              <span>1.5M views</span> • <span>6 months ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="video">
+      <div class="thumbnail">
+        <img src="https://i.ytimg.com/an_webp/L_9-t_1yRjg/mqdefault_6s.webp?du=3000&sqp=CJiY380G&rs=AOn4CLAjt22Dj-4PzP7OOc4SLLIwNyYtww" alt="nineth-video">
+      </div>
+      <div class="details">
+        <div class="profile">
+          <img src="./Assets/premier league.jpg" alt="premier-league-icon">
+        </div>
+        <div class="video-details">
+          <p>EVERY Weekend Goal | Matchweek 30 | 2025/26 Premier League Highlights</p>
+          <div class="posted-by">
+            <span>Premier League</span>
+            <div class="view-date">
+              <span>30k views</span> • <span>11 hours ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="video">
+      <div class="thumbnail">
+        <img src="https://i.ytimg.com/vi/Oe421EPjeBE/hqdefault.jpg" alt="tenth-video">
+      </div>
+      <div class="details">
+        <div class="profile">
+          <img src="./Assets/mosh.jpg" alt="coding-icon">
+        </div>
+        <div class="video-details">
+          <p>Python Crash Course - Beginner Tutorial</p>
+          <div class="posted-by">
+            <span>Programming with Mosh</span>
+            <div class="view-date">
+              <span>2M views</span> • <span>1 year ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="video">
+      <div class="thumbnail">
+        <img src="https://i.ytimg.com/vi/kJQP7kiw5Fk/hqdefault.jpg" alt="eleventh-video">
+      </div>
+      <div class="details">
+        <div class="profile">
+          <img src="./Assets/louis.jpg" alt="music-icon">
+        </div>
+        <div class="video-details">
+          <p>Despacito - Luis Fonsi ft. Daddy Yankee</p>
+          <div class="posted-by">
+            <span>Luis Fonsi</span>
+            <div class="view-date">
+              <span>8B views</span> • <span>7 years ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="video">
+      <div class="thumbnail">
+        <img src="https://i.ytimg.com/vi/3JZ_D3ELwOQ/hqdefault.jpg" alt="twelveth-video">
+      </div>
+      <div class="details">
+        <div class="profile">
+          <img src="./Assets/mark ronson.jpg" alt="music-icon">
+        </div>
+        <div class="video-details">
+          <p>Uptown Funk - Mark Ronson ft. Bruno Mars</p>
+          <div class="posted-by">
+            <span>Mark Ronson</span>
+            <div class="view-date">
+              <span>5B views</span> • <span>9 years ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+              
+           
+
+
+
+            
+
+
+        </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
